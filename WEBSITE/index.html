@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map Motion Studio - The Future of Animation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Matching the dark background from reference */
+            color: #e5e5e5; /* A slightly off-white for better readability */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'DM Serif Display', serif;
+            color: #ffffff;
+        }
+        .highlight-text {
+            color: #FDE047; /* A bright, vibrant yellow from reference */
+        }
+        .btn-primary {
+            background-color: #FDE047;
+            color: #0d0d0d;
+            font-weight: 700;
+            padding: 12px 32px;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn-primary:hover {
+            background-color: #FACC15; /* Slightly darker yellow on hover */
+            transform: scale(1.05);
+        }
+        .section-bg {
+            background-color: #1c1c1c; /* A slightly lighter dark for section backgrounds */
+        }
+        .card-bg {
+             background-color: #262626; /* Darker cards */
+        }
+        .border-color {
+            border-color: #404040;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-[#0d0d0d]/80 backdrop-blur-sm py-4 px-4 sm:px-8 lg:px-16 sticky top-0 z-50 border-b border-color">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">map Motion Studio</a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors">Home</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors">Services</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors">Portfolio</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors">About</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors">Contact</a>
+            </nav>
+            <button class="hidden md:inline-block btn-primary py-2 px-6">
+                Get Started
+            </button>
+            <button class="md:hidden text-white" id="menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4">
+             <nav class="flex flex-col space-y-2 text-center">
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors py-2">Home</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors py-2">Services</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors py-2">Portfolio</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors py-2">About</a>
+                <a href="#" class="text-gray-300 hover:text-yellow-300 transition-colors py-2">Contact</a>
+                <button class="btn-primary py-2 px-6 mt-2">
+                    Get Started
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8 relative overflow-hidden">
+            <div class="container mx-auto text-center relative">
+                <img src="https://placehold.co/150x150/FDE047/0D0D0D?text=Animator" alt="Animator Character" class="mx-auto mb-8 rounded-full shadow-lg border-4 border-yellow-300">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                    The Future of <span class="highlight-text">Animation</span>
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg text-gray-400 mb-8">
+                    We create stunning animations that tell your story, captivate your audience, and drive results. From explainer videos to complex 3D models, we bring your ideas to life.
+                </p>
+                <button class="btn-primary">
+                    Explore Our Work
+                </button>
+            </div>
+        </section>
+
+        <!-- Video Showcase Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8 section-bg">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                        <img src="https://placehold.co/600x400/000000/FDE047?text=Animation+1" class="w-full h-full object-cover" alt="Animation thumbnail 1">
+                    </div>
+                    <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                        <img src="https://placehold.co/600x400/000000/FDE047?text=Animation+2" class="w-full h-full object-cover" alt="Animation thumbnail 2">
+                    </div>
+                    <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                        <img src="https://placehold.co/600x400/000000/FDE047?text=Animation+3" class="w-full h-full object-cover" alt="Animation thumbnail 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 360 Solution Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">A 360° Solution For Your Needs</h2>
+                <p class="max-w-3xl mx-auto text-gray-400 mb-12">
+                    We cover every stage of the animation pipeline, ensuring a seamless and high-quality production from start to finish.
+                </p>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <div class="flex items-center space-x-3 card-bg p-4 rounded-lg border border-color">
+                        <i data-lucide="pen-tool" class="text-yellow-300"></i>
+                        <span>2D Animation</span>
+                    </div>
+                    <div class="flex items-center space-x-3 card-bg p-4 rounded-lg border border-color">
+                        <i data-lucide="box" class="text-yellow-300"></i>
+                        <span>3D Modeling</span>
+                    </div>
+                    <div class="flex items-center space-x-3 card-bg p-4 rounded-lg border border-color">
+                        <i data-lucide="clapperboard" class="text-yellow-300"></i>
+                        <span>Motion Graphics</span>
+                    </div>
+                    <div class="flex items-center space-x-3 card-bg p-4 rounded-lg border border-color">
+                        <i data-lucide="film" class="text-yellow-300"></i>
+                        <span>VFX & Compositing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8 section-bg">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Why Choose Us?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-yellow-400/10 p-4 rounded-full mb-4 border border-yellow-400/20">
+                            <i data-lucide="lightbulb" class="text-yellow-300 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Creative Excellence</h3>
+                        <p class="text-gray-400">Our team of artists pushes creative boundaries to deliver unique and memorable animations.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-yellow-400/10 p-4 rounded-full mb-4 border border-yellow-400/20">
+                            <i data-lucide="users" class="text-yellow-300 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Client-Centric Approach</h3>
+                        <p class="text-gray-400">We collaborate closely with you at every step to ensure your vision is perfectly realized.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-yellow-400/10 p-4 rounded-full mb-4 border border-yellow-400/20">
+                            <i data-lucide="award" class="text-yellow-300 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Quality & Precision</h3>
+                        <p class="text-gray-400">We are committed to the highest standards of quality, delivering polished and professional results.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold highlight-text">12+</p>
+                        <p class="text-gray-400 mt-2">Years of Experience</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold highlight-text">98+</p>
+                        <p class="text-gray-400 mt-2">Happy Clients</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold highlight-text">7k</p>
+                        <p class="text-gray-400 mt-2">Projects Completed</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold highlight-text">83</p>
+                        <p class="text-gray-400 mt-2">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Works Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8 section-bg">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Recent Works</h2>
+                <p class="max-w-2xl mx-auto text-gray-400 mb-12">
+                    Check out some of our latest and greatest projects that showcase our passion for animation.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+A" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 1">
+                    </div>
+                    <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+B" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 2">
+                    </div>
+                    <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+C" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 3">
+                    </div>
+                     <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+D" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 4">
+                    </div>
+                    <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+E" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 5">
+                    </div>
+                    <div class="rounded-xl shadow-lg overflow-hidden group border-2 border-color hover:border-yellow-300 transition-all duration-300">
+                        <img src="https://placehold.co/600x400/1c1c1c/FDE047?text=Project+F" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Recent work 6">
+                    </div>
+                </div>
+                <button class="mt-12 btn-primary">
+                    View All Projects
+                </button>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="card-bg p-8 rounded-xl shadow-md text-left border border-color">
+                        <img src="https://placehold.co/48x48/0d0d0d/FDE047?text=AV" alt="Client Avatar" class="rounded-full mb-4">
+                        <p class="text-gray-400 mb-4">"The team at map Motion Studio is incredibly talented. They took our concept and turned it into a masterpiece. Highly recommended!"</p>
+                        <p class="font-semibold text-white">Alex V.</p>
+                        <p class="text-sm text-gray-500">CEO, TechCorp</p>
+                    </div>
+                    <div class="card-bg p-8 rounded-xl shadow-md text-left border border-color">
+                        <img src="https://placehold.co/48x48/0d0d0d/FDE047?text=JS" alt="Client Avatar" class="rounded-full mb-4">
+                        <p class="text-gray-400 mb-4">"Working with them was a breeze. Professional, responsive, and the final animation exceeded all our expectations."</p>
+                        <p class="font-semibold text-white">Jessica S.</p>
+                        <p class="text-sm text-gray-500">Marketing Director, Innovate Inc.</p>
+                    </div>
+                    <div class="card-bg p-8 rounded-xl shadow-md text-left border border-color">
+                        <img src="https://placehold.co/48x48/0d0d0d/FDE047?text=MB" alt="Client Avatar" class="rounded-full mb-4">
+                        <p class="text-gray-400 mb-4">"Their creativity and attention to detail are second to none. They brought our brand story to life in a way we never thought possible."</p>
+                        <p class="font-semibold text-white">Michael B.</p>
+                        <p class="text-sm text-gray-500">Founder, Creative Co.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8 section-bg">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">How It Works</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div class="flex items-start space-x-6 mb-8">
+                            <div class="bg-yellow-400 text-black w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xl">1</div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Discovery & Scripting</h3>
+                                <p class="text-gray-400">We start by understanding your goals and audience, then craft a compelling script and storyboard.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start space-x-6 mb-8">
+                            <div class="bg-yellow-400 text-black w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xl">2</div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Design & Animation</h3>
+                                <p class="text-gray-400">Our artists create the visual style and bring the story to life through meticulous animation.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start space-x-6">
+                            <div class="bg-yellow-400 text-black w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xl">3</div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Sound & Delivery</h3>
+                                <p class="text-gray-400">We add professional voice-overs, music, and sound effects before delivering the final high-quality video.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-rows-3 gap-4">
+                        <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                            <img src="https://placehold.co/600x338/000000/FDE047?text=Step+1+Visual" class="w-full h-full object-cover" alt="How it works visual 1">
+                        </div>
+                        <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                             <img src="https://placehold.co/600x338/000000/FDE047?text=Step+2+Visual" class="w-full h-full object-cover" alt="How it works visual 2">
+                        </div>
+                        <div class="bg-black rounded-xl shadow-lg overflow-hidden aspect-video border border-color">
+                             <img src="https://placehold.co/600x338/000000/FDE047?text=Step+3+Visual" class="w-full h-full object-cover" alt="How it works visual 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs Section -->
+        <section class="py-16 sm:py-24 px-4 sm:px-8">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                    <div class="card-bg border border-color p-6 rounded-lg" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold text-white">
+                            <span>What is the typical timeline for an animation project?</span>
+                            <i x-show="!open" data-lucide="chevron-down" class="text-yellow-300"></i>
+                            <i x-show="open" data-lucide="chevron-up" class="text-yellow-300"></i>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-400">
+                            A typical 60-90 second explainer video takes about 4-6 weeks from start to finish. However, timelines can vary significantly based on the complexity, style, and length of the animation. We'll provide a detailed schedule after our initial discovery call.
+                        </div>
+                    </div>
+                    <div class="card-bg border border-color p-6 rounded-lg" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold text-white">
+                            <span>How much does an animation cost?</span>
+                            <i x-show="!open" data-lucide="chevron-down" class="text-yellow-300"></i>
+                            <i x-show="open" data-lucide="chevron-up" class="text-yellow-300"></i>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-400">
+                           Pricing depends on various factors like animation style (2D, 3D, motion graphics), video length, and complexity. We offer custom quotes tailored to your specific needs. Contact us for a free, no-obligation estimate.
+                        </div>
+                    </div>
+                    <div class="card-bg border border-color p-6 rounded-lg" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold text-white">
+                            <span>What do you need from me to get started?</span>
+                            <i x-show="!open" data-lucide="chevron-down" class="text-yellow-300"></i>
+                            <i x-show="open" data-lucide="chevron-up" class="text-yellow-300"></i>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-400">
+                            To start, we just need your idea! A project brief, brand guidelines, and any specific goals you have are also very helpful. From there, we'll guide you through the entire process.
+                        </div>
+                    </div>
+                     <div class="card-bg border border-color p-6 rounded-lg" x-data="{ open: false }">
+                        <button @click="open = !open" class="w-full flex justify-between items-center text-left text-lg font-semibold text-white">
+                            <span>Can I provide feedback during the process?</span>
+                            <i x-show="!open" data-lucide="chevron-down" class="text-yellow-300"></i>
+                            <i x-show="open" data-lucide="chevron-up" class="text-yellow-300"></i>
+                        </button>
+                        <div x-show="open" x-transition class="mt-4 text-gray-400">
+                            Absolutely! We have dedicated review stages for the script, storyboard, design, and animation. Your feedback is crucial to ensuring the final product aligns perfectly with your vision.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="section-bg mt-16 border-t border-color">
+        <div class="container mx-auto py-12 px-4 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4">map Motion Studio</h3>
+                    <p class="text-gray-400">Bringing ideas to life through the art of animation.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-300">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-300">Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-300">Portfolio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Connect With Us</h4>
+                     <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-yellow-300"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-300"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-300"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-300"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Get In Touch</h4>
+                    <p class="text-gray-400">Have a project in mind?</p>
+                    <button class="mt-4 btn-primary">
+                        Start a Project
+                    </button>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-color pt-8 text-center text-gray-500">
+                <p>&copy; 2024 map Motion Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
